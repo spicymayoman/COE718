@@ -1,0 +1,20 @@
+
+/.forge
+
+# Local project notes and tools
+/.codex/
+/Forge-Memory/
+/AGENTS.md
+/CONTEXT.md
+/tools/
+
+# Machine-local or generated content
+/*.uvoptx
+/*.uvguix.*
+/DebugConfig/
+/Listings/
+/RTE/_*/
+/Objects/*
+!/Objects/MediaCenter.hex
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+1. Flash this updated MediaCenter project and run it.
+2. Connect the board USB device port to the PC and open MP3 player.
+3. Select the board USB speaker in Windows sound output.
+4. Open Nyan_Cat.mp3 in your usual PC media player and press Play.
+5. Turn the board potentiometer for volume.
+6. Release the joystick after opening the screen; press inward again OR move LEFT to exit.
+
+The PC decodes the track. The board receives USB audio; selecting the menu item does not start PC playback automatically.
+The MP3 is the loop served by https://www.nyan.cat/music/original.mp3 (retrieved 2026-11-26).
